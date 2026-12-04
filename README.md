@@ -41,3 +41,4 @@ The benchmark page summarizes results reported by the cited papers and comparati
 ## Scope and contributions
 
 Corrections and additions are welcome through issues or pull requests. Please include the original paper or official project source when proposing a new entry, and distinguish peer-reviewed publications, workshop papers, preprints, datasets, methods, and benchmarks.
+
